@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ShopSphere | Shop</title>
+    <meta name="description" content="Browse the ShopSphere catalog, filter by category and price, and sort by price or popularity." />
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <script>document.documentElement.setAttribute("data-theme", localStorage.getItem("shopsphere-theme") || "light");</script>
+  </head>
+  <body data-page="shop">
+    <div class="loadbar" aria-hidden="true"></div>
+    <header class="site-header">
+      <p class="announce">Free delivery over ₹999 · 7-day returns · Secure checkout</p>
+      <div class="header-bar">
+        <a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true"></span> ShopSphere</a>
+        <form class="search-form" action="products.html" method="get" role="search">
+          <label class="sr-only" for="site-search">Search products</label>
+          <input id="site-search" type="search" name="q" placeholder="Search headphones, shoes, lamps…" />
+          <button type="submit">Search</button>
+        </form>
+        <div class="header-actions">
+          <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme"><span class="theme-icon"></span></button>
+          <button class="text-btn" id="account-btn" type="button">Sign in</button>
+          <a class="text-btn" href="products.html?view=wishlist"><span class="label">Wishlist</span> <span class="count" id="wish-count">0</span></a>
+          <a class="cart-btn" href="cart.html"><span class="label">Cart</span> <span class="count" id="cart-count">0</span></a>
+          <button class="icon-btn menu-btn" id="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+            <span class="sr-only">Open menu</span><span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <a href="index.html" data-nav="home">Home</a>
+        <a href="products.html" data-nav="shop">Shop</a>
+        <a href="about.html" data-nav="about">About</a>
+        <a href="contact.html" data-nav="contact">Contact</a>
+      </nav>
+    </header>
+    <main class="container">
+      <div class="page-intro">
+        <p class="kicker">Catalog</p>
+        <h1 id="catalog-title">All products</h1>
+        <p id="result-count" class="muted"></p>
+      </div>
+      <div class="filters filter-bar" id="filters">
+        <div class="filter-group">
+          <p>Category</p>
+          <div class="chips" id="category-filters"></div>
+        </div>
+        <label>Min price <input id="min-price" type="number" min="0" value="0" /></label>
+        <label>Max price <input id="max-price" type="number" min="0" value="5000" /></label>
+        <label>Up to <input id="price-range" class="price-range" type="range" min="0" max="5000" value="5000" /></label>
+        <label>Sort
+          <select id="sort">
+            <option value="featured">Featured</option>
+            <option value="price-asc">Price: low to high</option>
+            <option value="price-desc">Price: high to low</option>
+            <option value="popular">Popularity</option>
+          </select>
+        </label>
+        <button class="btn btn-ghost" id="clear-filters" type="button">Clear</button>
+      </div>
+      <div id="product-grid" class="product-grid catalog-grid"></div>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div>
+          <a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true"></span> ShopSphere</a>
+          <p>Everyday electronics, fashion, home, and beauty. Delivered across India.</p>
+        </div>
+        <div>
+          <h2>Shop</h2>
+          <a href="products.html">All products</a>
+          <a href="products.html?category=Electronics">Electronics</a>
+          <a href="products.html?category=Fashion">Fashion</a>
+          <a href="cart.html">Cart</a>
+        </div>
+        <div>
+          <h2>Company</h2>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+          <a href="contact.html#faq">FAQs</a>
+        </div>
+        <div>
+          <h2>Connect</h2>
+          <a href="mailto:care@shopsphere.in">care@shopsphere.in</a>
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+      </div>
+      <p class="legal">© 2026 ShopSphere. All rights reserved.</p>
+    </footer>
+    <script src="js/products.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/search.js"></script>
+  </body>
+</html>

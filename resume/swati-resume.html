@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Swati Sah — Resume</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: Inter, Arial, sans-serif;
+        background: #f4f4f5;
+        color: #18181b;
+      }
+      .sheet {
+        width: min(800px, calc(100% - 32px));
+        margin: 32px auto;
+        background: #fff;
+        padding: 48px;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+      }
+      h1 { margin: 0; }
+      .title { color: #7c3aed; margin: 6px 0 18px; }
+      h2 {
+        border-bottom: 2px solid #18181b;
+        font-size: 14px;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+      p, li { line-height: 1.55; color: #3f3f46; }
+      .actions { margin-top: 24px; display: flex; gap: 12px; }
+      .contact a {
+        background: none;
+        color: #7c3aed;
+        padding: 0;
+        border-radius: 0;
+      }
+      a, button {
+        background: #8b5cf6;
+        color: #fff;
+        border: 0;
+        padding: 10px 16px;
+        border-radius: 8px;
+        text-decoration: none;
+        cursor: pointer;
+        font: inherit;
+      }
+      @media print {
+        body { background: #fff; }
+        .sheet { box-shadow: none; margin: 0; width: auto; }
+        .actions { display: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <article class="sheet">
+      <h1>Swati Sah</h1>
+      <p class="title">Aspiring Web Developer | BCA Student</p>
+      <p class="contact">
+        <a href="mailto:shawsswati@gmail.com">shawsswati@gmail.com</a>
+        · <a href="tel:+919883826598">9883826598</a>
+        · <a href="https://www.linkedin.com/in/swati-sah-392b00370">LinkedIn</a>
+        · <a href="https://github.com/codeswithswati">github.com/codeswithswati</a>
+      </p>
+      <p>
+        I build clean, responsive, and user-friendly websites. I'm passionate about exploring new technologies,
+        solving problems, and turning creative ideas into functional digital experiences.
+      </p>
+      <h2>Education</h2>
+      <p>
+        <strong>Bachelor of Computer Applications (BCA)</strong><br />
+        Heritage Academy · Maulana Abul Kalam Azad University of Technology (MAKAUT)<br />
+        Currently 5th Semester
+      </p>
+      <p>
+        <strong>Higher Secondary (Class XII), 2024</strong><br />
+        Taltala High School · 61%
+      </p>
+      <p>
+        <strong>Secondary (Class X), 2022</strong><br />
+        Sonarpur Siksha Sadan · 80%
+      </p>
+      <h2>Skills</h2>
+      <p>HTML5, CSS3, JavaScript, React.js (learning), TypeScript (learning), SQL, Git &amp; GitHub, Responsive Web Design, VS Code</p>
+      <h2>Projects</h2>
+      <ul>
+        <li>
+          <strong>ShopSphere – Modern E-commerce Website</strong> — Responsive store with search, filters, cart, and demo checkout. HTML, CSS, JavaScript, LocalStorage.
+        </li>
+        <li>
+          <strong>Personal Portfolio Website</strong> — Profile, skills, projects, and contact. HTML, CSS, JavaScript.
+        </li>
+      </ul>
+      <h2>About</h2>
+      <p>
+        BCA student at Heritage Academy with a strong interest in Web Development and Software Engineering.
+        Continuously improving through hands-on projects. Goal: become a skilled developer and build meaningful
+        digital experiences.
+      </p>
+      <div class="actions">
+        <button type="button" onclick="window.print()">Print / Save as PDF</button>
+        <a href="../index.html">Back to portfolio</a>
+      </div>
+    </article>
+  </body>
+</html>

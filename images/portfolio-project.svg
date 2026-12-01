@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600">
+  <rect width="960" height="600" fill="#0B0B0B"/>
+  <rect width="960" height="64" fill="#151515"/>
+  <circle cx="40" cy="32" r="12" fill="#8B5CF6"/>
+  <text x="60" y="38" fill="#fff" font-family="Inter, Arial" font-size="16" font-weight="700">Swati Sah</text>
+  <text x="520" y="38" fill="#A1A1AA" font-family="Inter, Arial" font-size="13">Home  About  Skills  Projects  Contact</text>
+  <text x="64" y="180" fill="#A78BFA" font-family="Inter, Arial" font-size="18">Hi, I'm Swati Sah.</text>
+  <text x="64" y="230" fill="#fff" font-family="Inter, Arial" font-size="36" font-weight="800">Aspiring Web Developer</text>
+  <text x="64" y="278" fill="#A1A1AA" font-family="Inter, Arial" font-size="16">Clean, responsive, user-friendly websites.</text>
+  <rect x="64" y="310" width="150" height="40" rx="10" fill="#8B5CF6"/>
+  <rect x="228" y="310" width="150" height="40" rx="10" fill="none" stroke="#333"/>
+  <rect x="620" y="120" width="276" height="360" rx="24" fill="#1C1C1C"/>
+  <rect x="648" y="148" width="220" height="220" rx="18" fill="#2A1848"/>
+  <text x="758" y="270" text-anchor="middle" fill="#fff" font-family="Inter, Arial" font-size="42" font-weight="700">SS</text>
+  <rect x="64" y="400" width="200" height="120" rx="16" fill="#1C1C1C"/>
+  <rect x="280" y="400" width="200" height="120" rx="16" fill="#1C1C1C"/>
+  <rect x="496" y="400" width="100" height="120" rx="16" fill="#1C1C1C"/>
+</svg>

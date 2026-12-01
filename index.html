@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Swati Sah — Aspiring Web Developer and BCA student. Clean, responsive websites and thoughtful digital experiences."
+    />
+    <title>Swati Sah | Aspiring Web Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <div class="bg-glow" aria-hidden="true"></div>
+    <div class="bg-grid" aria-hidden="true"></div>
+
+    <header class="nav" id="top">
+      <div class="container nav__inner">
+        <a class="nav__logo" href="#home">
+          <span class="nav__mark">SS</span>
+          <span>Swati Sah</span>
+        </a>
+        <nav class="nav__links" id="nav-links" aria-label="Primary">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#education">Education</a>
+          <a href="#certificates">Certificates</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="nav__actions">
+          <button class="icon-btn" id="theme-toggle" type="button" title="Toggle theme">
+            <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+            </svg>
+            <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 14.5A8.5 8.5 0 1 1 9.5 3 7 7 0 0 0 21 14.5z" />
+            </svg>
+            <span class="sr-only">Toggle dark and light mode</span>
+          </button>
+          <button class="nav__menu" id="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+            <span></span><span></span><span></span>
+            <span class="sr-only">Open menu</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="container hero__grid">
+          <div class="hero__copy">
+            <p class="eyebrow">Hi, I'm Swati Sah.</p>
+            <h1>Aspiring Web Developer <span>| BCA Student</span></h1>
+            <p class="lede">
+              I build clean, responsive, and user-friendly websites. I'm passionate about exploring new technologies,
+              solving problems, and turning creative ideas into functional digital experiences.
+            </p>
+            <div class="hero__cta">
+              <a class="btn btn--primary" href="#projects">View My Work</a>
+              <a class="btn btn--ghost" href="resume/Swati_Sah_Frontend_Developer_Resume.pdf" download="Swati_Sah_Frontend_Developer_Resume.pdf">Download CV</a>
+            </div>
+            <div class="hero__social">
+              <a class="js-linkedin" href="#" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a class="js-github" href="https://github.com/codeswithswati" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </div>
+          <div class="hero__panel">
+            <div class="profile-card">
+              <div class="profile-card__photo">
+                <img src="images/swati.jpg" alt="Swati Sah" />
+              </div>
+              <p class="profile-card__tag">Currently learning · HTML, CSS, JavaScript &amp; React</p>
+              <p class="profile-card__note">Heritage Academy · MAKAUT · 5th Semester</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="container">
+          <p class="section-kicker reveal">Introduction</p>
+          <h2 class="section-title reveal">About Me</h2>
+          <div class="about reveal">
+            <p>
+              I'm Swati Sah, a BCA student at Heritage Academy affiliated with MAKAUT, with a strong interest in Web
+              Development and Software Engineering.
+            </p>
+            <p>
+              I enjoy creating websites, experimenting with layouts, and learning how technology works behind the scenes.
+            </p>
+            <p>
+              I'm continuously improving my technical skills through hands-on projects and practical learning. My goal is
+              to become a skilled developer and build meaningful digital experiences.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt" id="skills">
+        <div class="container">
+          <p class="section-kicker reveal">What I work with</p>
+          <h2 class="section-title reveal">Skills / Tech Stack</h2>
+          <p class="section-lead reveal">
+            Technologies I have learned or am currently learning. I am a beginner, and this list reflects where I am
+            in my journey — not expert-level claims.
+          </p>
+          <div class="skills-grid">
+            <article class="skill-card reveal">
+              <div class="skill-card__icon skill-card__icon--html" aria-hidden="true">5</div>
+              <h3>HTML5</h3>
+              <p>Semantic structure and accessible page layouts.</p>
+            </article>
+            <article class="skill-card reveal">
+              <div class="skill-card__icon skill-card__icon--css" aria-hidden="true">3</div>
+              <h3>CSS3</h3>
+              <p>Responsive layouts, Flexbox, Grid, and visual design.</p>
+            </article>
+            <article class="skill-card reveal">
+              <div class="skill-card__icon skill-card__icon--js" aria-hidden="true">JS</div>
+              <h3>JavaScript</h3>
+              <p>Interactivity, DOM updates, and small UI features.</p>
+            </article>
+            <article class="skill-card reveal">
+              <div class="skill-card__icon skill-card__icon--react" aria-hidden="true">⚛</div>
+              <h3>React.js</h3>
+              <p>Currently learning components, props, and UI thinking.</p>
+            </article>
+            <article class="skill-card reveal">
+              <div class="skill-card__icon skill-card__icon--ts" aria-hidden="true">TS</div>
+              <h3>TypeScript</h3>
+              <p>Currently exploring typed JavaScript basics.</p>
+            </article>
+            <article class="skill-card reveal">
+              <div class="skill-card__icon skill-card__icon--sql" aria-hidden="true">SQL</div>
+              <h3>SQL</h3>
+              <p>Queries, tables, and working with structured data.</p>
+            </article>
+            <article class="skill-card reveal">
+              <div class="skill-card__icon" aria-hidden="true">⌘</div>
+              <h3>Git &amp; GitHub</h3>
+              <p>Version control and sharing project source code.</p>
+            </article>
+            <article class="skill-card reveal">
+              <div class="skill-card__icon" aria-hidden="true">▣</div>
+              <h3>Responsive Web Design</h3>
+              <p>Layouts that adapt to phones, tablets, and laptops.</p>
+            </article>
+            <article class="skill-card reveal">
+              <div class="skill-card__icon" aria-hidden="true">{ }</div>
+              <h3>VS Code</h3>
+              <p>Everyday editor for writing and debugging code.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="container">
+          <p class="section-kicker reveal">Selected work</p>
+          <h2 class="section-title reveal">Projects</h2>
+          <p class="section-lead reveal">
+            A small set of projects I have built while learning. I will add more cards here as I complete new work.
+          </p>
+          <div class="project-grid">
+            <article class="project-card reveal">
+              <div class="project-card__media">
+                <img src="images/stockly-project.svg" alt="Preview of the Stockly inventory dashboard" />
+              </div>
+              <div class="project-card__body">
+                <p class="project-card__index">Project 01</p>
+                <h3>Stockly – Inventory &amp; Billing</h3>
+                <p>
+                  A full-stack app for stock, suppliers, GST billing, sales history, reports, and demand insights.
+                </p>
+                <ul class="tags">
+                  <li>React</li>
+                  <li>Node.js</li>
+                  <li>Express</li>
+                  <li>MongoDB</li>
+                </ul>
+                <div class="project-card__actions">
+                  <a class="btn btn--primary" href="projects/stockly-demo/index.html" target="_blank" rel="noopener">Live Demo</a>
+                  <a class="btn btn--ghost js-github" href="https://github.com/codeswithswati" target="_blank" rel="noopener noreferrer">GitHub Code</a>
+                </div>
+              </div>
+            </article>
+            <article class="project-card reveal">
+              <div class="project-card__media">
+                <img src="images/shopsphere-project.svg" alt="Preview of the ShopSphere store homepage" />
+              </div>
+              <div class="project-card__body">
+                <p class="project-card__index">Project 02</p>
+                <h3>ShopSphere – Modern E-commerce Website</h3>
+                <p>
+                  A responsive shopping site with search, filters, a cart saved in the browser, and a demo checkout.
+                </p>
+                <ul class="tags">
+                  <li>HTML5</li>
+                  <li>CSS3</li>
+                  <li>JavaScript</li>
+                  <li>LocalStorage</li>
+                </ul>
+                <div class="project-card__actions">
+                  <a class="btn btn--primary" href="projects/shopsphere/index.html" target="_blank" rel="noopener">Live Demo</a>
+                  <a class="btn btn--ghost js-github" href="https://github.com/codeswithswati" target="_blank" rel="noopener noreferrer">GitHub Code</a>
+                </div>
+              </div>
+            </article>
+            <article class="project-card reveal">
+              <div class="project-card__media">
+                <img src="images/portfolio-project.svg" alt="Preview of this personal portfolio website" />
+              </div>
+              <div class="project-card__body">
+                <p class="project-card__index">Project 03</p>
+                <h3>Personal Portfolio Website</h3>
+                <p>
+                  A personal website showcasing my profile, technical skills, projects, and web development journey.
+                </p>
+                <ul class="tags">
+                  <li>HTML5</li>
+                  <li>CSS3</li>
+                  <li>JavaScript</li>
+                </ul>
+                <div class="project-card__actions">
+                  <a class="btn btn--primary" href="#home">Live Demo</a>
+                  <a class="btn btn--ghost js-github" href="https://github.com/codeswithswati" target="_blank" rel="noopener noreferrer">GitHub Code</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt" id="education">
+        <div class="container">
+          <p class="section-kicker reveal">Background</p>
+          <h2 class="section-title reveal">Education</h2>
+          <div class="edu-list">
+            <article class="edu-card reveal">
+              <div class="edu-card__meta">
+                <span>2024 — Present</span>
+                <span>5th Semester</span>
+              </div>
+              <h3>Bachelor of Computer Applications (BCA)</h3>
+              <p class="edu-card__place">Heritage Academy</p>
+              <p class="edu-card__uni">Maulana Abul Kalam Azad University of Technology (MAKAUT)</p>
+              <p>
+                Currently pursuing BCA with an interest in Web Development, Programming, and Software Engineering.
+              </p>
+              <p class="edu-card__courses">
+                Relevant coursework: Programming Fundamentals, Web Technologies, Database Management, and Computer
+                Fundamentals.
+              </p>
+            </article>
+            <article class="edu-card reveal">
+              <div class="edu-card__meta">
+                <span>2024</span>
+                <span>61%</span>
+              </div>
+              <h3>Higher Secondary (Class XII)</h3>
+              <p class="edu-card__place">Taltala High School</p>
+            </article>
+            <article class="edu-card reveal">
+              <div class="edu-card__meta">
+                <span>2022</span>
+                <span>80%</span>
+              </div>
+              <h3>Secondary (Class X)</h3>
+              <p class="edu-card__place">Sonarpur Siksha Sadan</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="certificates">
+        <div class="container">
+          <p class="section-kicker reveal">Credentials</p>
+          <h2 class="section-title reveal">Certifications &amp; Achievements</h2>
+          <p class="section-lead reveal">
+            Certificates I have received from training programmes and courses.
+          </p>
+          <div class="project-grid">
+            <article class="cert-card reveal">
+              <a class="cert-card__media" href="resume/Swati_Sah_Industrial_Training_Certificate.pdf" target="_blank" rel="noopener">
+                <img src="images/certificate.jpg" alt="Industrial training certificate awarded to Swati Kumari Sah" />
+              </a>
+              <div class="cert-card__body">
+                <p class="project-card__index">Euphoria GenX · The Heritage Academy</p>
+                <h3>Industrial Training in Cloud-Based MERN Stack Development with AI Integration</h3>
+                <p>
+                  Completed 4 August 2026 to 30 September 2026. Issued 1 October 2026. Serial no. EG-26-5109.
+                </p>
+                <a class="btn btn--primary" href="resume/Swati_Sah_Industrial_Training_Certificate.pdf" target="_blank" rel="noopener">View certificate</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt" id="contact">
+        <div class="container contact">
+          <div class="reveal">
+            <p class="section-kicker">Get in touch</p>
+            <h2 class="section-title">Let's Connect!</h2>
+            <p class="section-lead">
+              Have an opportunity, project idea, or just want to connect? I'm always open to learning, collaborating,
+              and exploring new opportunities in Web Development. Feel free to get in touch!
+            </p>
+            <ul class="contact-list">
+              <li>
+                <span>Email</span>
+                <a class="js-email-link" href="mailto:shawsswati@gmail.com">shawsswati@gmail.com</a>
+              </li>
+              <li>
+                <span>Phone</span>
+                <a class="js-phone-link" href="tel:+919883826598">9883826598</a>
+              </li>
+              <li>
+                <span>LinkedIn</span>
+                <a class="js-linkedin" href="https://www.linkedin.com/in/swati-sah-392b00370" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              </li>
+              <li>
+                <span>GitHub</span>
+                <a class="js-github" href="https://github.com/codeswithswati" target="_blank" rel="noopener noreferrer">github.com/codeswithswati</a>
+              </li>
+            </ul>
+          </div>
+          <form class="contact-form reveal" id="contact-form" novalidate>
+            <label>
+              Name
+              <input type="text" name="name" required autocomplete="name" placeholder="Your name" />
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" required autocomplete="email" placeholder="you@email.com" />
+            </label>
+            <label>
+              Message
+              <textarea name="message" rows="5" required placeholder="How can we work together?"></textarea>
+            </label>
+            <button class="btn btn--primary" type="submit">Send Message</button>
+            <p class="form-status" id="form-status" role="status"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <p>Designed &amp; Built by Swati Sah</p>
+        <p>© 2026 Swati Sah. All Rights Reserved.</p>
+        <p>Made with HTML, CSS &amp; JavaScript.</p>
+      </div>
+    </footer>
+
+    <a class="to-top" id="to-top" href="#home" aria-label="Back to top">↑</a>
+    <script src="js/script.js"></script>
+  </body>
+</html>

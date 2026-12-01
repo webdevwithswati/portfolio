@@ -1,0 +1,26 @@
+Stockly project update
+
+Changes made:
+- Fixed Sales History invoice actions: View, Print, and Download PDF are separate buttons.
+- Fixed the Sales History download handler to pass the row's bill instead of selectedBill.
+- Added Download PDF to Invoice Details beside Print Invoice.
+- Delayed temporary object URL cleanup to give the browser time to start the PDF download.
+
+Project folders:
+- client/
+- server/
+
+Setup:
+1. Keep your existing server/.env file locally; it is intentionally not included in this ZIP.
+2. In server/: npm install, then npm run dev.
+3. In client/: npm install, then npm run dev.
+4. Open the Vite URL and log in.
+
+Security:
+- Do not share JWT tokens or MongoDB credentials.
+- Since a JWT token was exposed in chat earlier, rotate JWT_SECRET in server/.env and log in again.
+
+Validation performed here:
+- Node syntax checks passed for server.js, all route files, models, and middleware.
+- JSX/JavaScript syntax transpilation checks passed for App.jsx, Auth.jsx, BarcodeScanner.jsx, Reports.jsx, and SupplierPurchase.jsx.
+- Full Vite production build was not run because dependency installation timed out in this environment.

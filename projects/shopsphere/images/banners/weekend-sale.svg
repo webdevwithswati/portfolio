@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460">
+  <rect width="640" height="460" rx="28" fill="#0B1F3A"/>
+  <circle cx="470" cy="150" r="92" fill="#F97316"/>
+  <circle cx="438" cy="124" r="22" fill="#FFEDD5"/>
+  <rect x="70" y="250" width="150" height="120" rx="18" fill="#132C4E"/>
+  <rect x="250" y="210" width="130" height="160" rx="18" fill="#1C3D68"/>
+  <path d="M300 250h40l18 70H286z" fill="#F97316"/>
+  <circle cx="304" cy="346" r="10" fill="#F8FAFC"/>
+  <circle cx="348" cy="346" r="10" fill="#F8FAFC"/>
+  <text x="70" y="120" fill="#F8FAFC" font-family="Arial, sans-serif" font-size="42" font-weight="700">Weekend sale</text>
+  <text x="70" y="168" fill="#FDBA74" font-family="Arial, sans-serif" font-size="22">Up to 40% off selected styles</text>
+</svg>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ShopSphere | Checkout</title>
+    <meta name="description" content="Demo checkout for ShopSphere with a delivery form, payment choice, and order confirmation." />
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <script>document.documentElement.setAttribute("data-theme", localStorage.getItem("shopsphere-theme") || "light");</script>
+  </head>
+  <body data-page="cart">
+    <div class="loadbar" aria-hidden="true"></div>
+    <header class="site-header">
+      <p class="announce">Free delivery over ₹999 · 7-day returns · Secure checkout</p>
+      <div class="header-bar">
+        <a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true"></span> ShopSphere</a>
+        <form class="search-form" action="products.html" method="get" role="search">
+          <label class="sr-only" for="site-search">Search products</label>
+          <input id="site-search" type="search" name="q" placeholder="Search headphones, shoes, lamps…" />
+          <button type="submit">Search</button>
+        </form>
+        <div class="header-actions">
+          <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme"><span class="theme-icon"></span></button>
+          <button class="text-btn" id="account-btn" type="button">Sign in</button>
+          <a class="text-btn" href="products.html?view=wishlist"><span class="label">Wishlist</span> <span class="count" id="wish-count">0</span></a>
+          <a class="cart-btn" href="cart.html"><span class="label">Cart</span> <span class="count" id="cart-count">0</span></a>
+          <button class="icon-btn menu-btn" id="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+            <span class="sr-only">Open menu</span><span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <a href="index.html" data-nav="home">Home</a>
+        <a href="products.html" data-nav="shop">Shop</a>
+        <a href="about.html" data-nav="about">About</a>
+        <a href="contact.html" data-nav="contact">Contact</a>
+      </nav>
+    </header>
+    <main class="container page-intro">
+      <div class="checkout-layout">
+        <form class="stack" id="checkout-form" novalidate>
+          <div>
+            <p class="kicker">Checkout</p>
+            <h1>Delivery details</h1>
+            <p class="muted">Delivery in 3–7 days. You can pay by cash, UPI, or card.</p>
+          </div>
+          <label>Full name <input name="name" autocomplete="name" required /><span class="field-error"></span></label>
+          <label>Email <input name="email" type="email" autocomplete="email" required /><span class="field-error"></span></label>
+          <label>Phone <input name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="10-digit mobile" required /><span class="field-error"></span></label>
+          <label>Address <input name="address" autocomplete="street-address" required /><span class="field-error"></span></label>
+          <label>City <input name="city" autocomplete="address-level2" required /><span class="field-error"></span></label>
+          <label>State <input name="state" autocomplete="address-level1" required /><span class="field-error"></span></label>
+          <label>PIN code <input name="pincode" inputmode="numeric" autocomplete="postal-code" required /><span class="field-error"></span></label>
+          <h2>Billing</h2>
+          <label class="pay-option"><input type="checkbox" id="same-billing" checked /> Billing address is the same as delivery</label>
+          <div id="billing-fields" class="stack" hidden>
+            <label>Billing name <input name="billName" autocomplete="name" /><span class="field-error"></span></label>
+            <label>Billing address <input name="billAddress" autocomplete="street-address" /><span class="field-error"></span></label>
+            <label>City <input name="billCity" autocomplete="address-level2" /><span class="field-error"></span></label>
+            <label>State <input name="billState" autocomplete="address-level1" /><span class="field-error"></span></label>
+            <label>PIN code <input name="billPincode" inputmode="numeric" autocomplete="postal-code" /><span class="field-error"></span></label>
+          </div>
+          <fieldset class="pay-options">
+            <legend>Payment method</legend>
+            <label class="pay-option"><input type="radio" name="payment" value="cod" checked /> Cash on delivery</label>
+            <label class="pay-option"><input type="radio" name="payment" value="upi" /> UPI</label>
+            <label class="pay-option"><input type="radio" name="payment" value="card" /> Card</label>
+          </fieldset>
+          <div id="upi-fields" hidden>
+            <label>UPI ID <input name="upi" placeholder="name@bank" /><span class="field-error"></span></label>
+          </div>
+          <div id="card-fields" hidden>
+            <label>Card number <input name="card" inputmode="numeric" autocomplete="off" placeholder="16 digits" /><span class="field-error"></span></label>
+            <label>Expiry <input name="expiry" placeholder="MM/YY" autocomplete="off" /><span class="field-error"></span></label>
+            <label>CVV <input name="cvv" inputmode="numeric" autocomplete="off" placeholder="123" /><span class="field-error"></span></label>
+          </div>
+          <button class="btn btn-primary" type="submit">Place Order</button>
+        </form>
+        <aside class="summary" id="order-summary"></aside>
+      </div>
+      <section class="confirm" id="confirmation" hidden></section>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div>
+          <a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true"></span> ShopSphere</a>
+          <p>Everyday electronics, fashion, home, and beauty. Delivered across India.</p>
+        </div>
+        <div>
+          <h2>Shop</h2>
+          <a href="products.html">All products</a>
+          <a href="products.html?category=Electronics">Electronics</a>
+          <a href="products.html?category=Fashion">Fashion</a>
+          <a href="cart.html">Cart</a>
+        </div>
+        <div>
+          <h2>Company</h2>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+          <a href="contact.html#faq">FAQs</a>
+        </div>
+        <div>
+          <h2>Connect</h2>
+          <a href="mailto:care@shopsphere.in">care@shopsphere.in</a>
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+      </div>
+      <p class="legal">© 2026 ShopSphere. All rights reserved.</p>
+    </footer>
+    <script src="js/products.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/checkout.js"></script>
+  </body>
+</html>
