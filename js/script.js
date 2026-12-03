@@ -2,7 +2,7 @@
 const SITE = {
   email: "shawsswati@gmail.com",
   phone: "9883826598",
-  github: "https://github.com/codeswithswati",
+  github: "https://github.com/webdevwithswati",
   linkedin: "https://www.linkedin.com/in/swati-sah-392b00370",
 };
 
